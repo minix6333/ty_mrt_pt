@@ -8,8 +8,8 @@
 
 | 資料夾 | 方法 | 什麼時候預測 |
 |---|---|---|
-| `day_ahead_forecast/` | 前一天預測 | 颱風前一天晚上 8 點 |
-| `intraday_update/` | 當天修正 | 颱風當天早上 9 點開始，每小時一次 |
+| [`methods/day_ahead_forecast/`](methods/day_ahead_forecast/) | 前一天預測 | 颱風前一天晚上 8 點 |
+| [`methods/intraday_update/`](methods/intraday_update/) | 當天修正 | 颱風當天早上 9 點開始，每小時一次 |
 
 ## 前一天預測
 
@@ -27,7 +27,7 @@ $$\hat{Y}_{s,h} = B_{s,h} \times c_s \times e^{a+bg_h} \times \phi_{s,h}$$
 
 其中 $s$ 代表車站，$h$ 代表小時。
 
-這樣拆之後，真的要從颱風日學的只有 $a$、$b$ 兩個參數和 108 個車站係數，$B$ 和 $\phi$ 都是從平常日的資料算出來的。每個部分的細節在 `day_ahead_forecast/README.md`。
+這樣拆之後，真的要從颱風日學的只有 $a$、$b$ 兩個參數和 108 個車站係數，$B$ 和 $\phi$ 都是從平常日的資料算出來的。每個部分的細節在 [`methods/day_ahead_forecast/README.md`](methods/day_ahead_forecast/README.md)。
 
 ## 當天修正
 
@@ -35,7 +35,7 @@ $$\hat{Y}_{s,h} = B_{s,h} \times c_s \times e^{a+bg_h} \times \phi_{s,h}$$
 
 $$\hat{Y}^{(u)}_{s,h} = B_{s,h} \times c_s \times e^{a+bg_h} \times \phi^{(u)}_{s,h} \times r_u^{\,0.9^{\,h-u+1}}$$
 
-$u$ 是目前進行修正的時間。$\phi^{(u)}_{s,h}$ 是用當下已知的停駛重算的停駛修正比例，$r_u$ 是最近兩小時全網的實際人數除以預測人數。細節在 `intraday_update/README.md`。
+$u$ 是目前進行修正的時間。$\phi^{(u)}_{s,h}$ 是用當下已知的停駛重算的停駛修正比例，$r_u$ 是最近兩小時全網的實際人數除以預測人數。細節在 [`methods/intraday_update/README.md`](methods/intraday_update/README.md)。
 
 ## 執行
 
