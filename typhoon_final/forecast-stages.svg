@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" lang="zh-TW" role="img" aria-labelledby="title desc">
+  <title id="title">颱風停班日的兩階段預測流程</title>
+  <desc id="desc">前一天晚上八點先預測各站一整天的搭車人次。當天上午七點到晚上十一點，每小時根據已知的搭車人次和停駛情況更新預測。</desc>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#eaf1ff"/>
+      <stop offset="1" stop-color="#e1f6f1"/>
+    </linearGradient>
+    <linearGradient id="route">
+      <stop offset=".35" stop-color="#2552ac"/>
+      <stop offset=".65" stop-color="#007669"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="284" rx="24" fill="url(#sky)"/>
+  <!-- Route and direction of travel -->
+  <rect y="90" width="1000" height="8" fill="url(#route)"/>
+  <path d="M472 84l10 10-10 10m17-20 10 10-10 10" fill="none" stroke="#126785" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fff" stroke-width="7">
+    <circle cx="65" cy="94" r="20" stroke="#2552ac"/>
+    <circle cx="557" cy="94" r="20" stroke="#007669"/>
+  </g>
+  <!-- Rain forecast -->
+  <g transform="translate(379 15)" stroke="#2552ac" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" fill="none">
+    <path d="M42 0a15 15 0 0 0 17 18A16 16 0 1 1 42 0Z" fill="#ffda83"/>
+    <path d="M12 40a10 10 0 0 1-1-20 14 14 0 0 1 27 3 9 9 0 0 1 0 17Z" fill="#fff"/>
+    <path d="M14 47l-3 6m15-6-5 10m17-10-3 6"/>
+  </g>
+  <!-- Updated ridership -->
+  <g transform="translate(875 19)" stroke="#007669" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" fill="none">
+    <path d="M5 26a22 22 0 0 1 40-12l4 6m0-11v11H38M49 30A22 22 0 0 1 9 42l-4-6m0 11V36h11"/>
+    <path d="M19 32v-7m8 7V17m8 15V22" stroke-width="4.5"/>
+  </g>
+  <g font-family="'Noto Sans CJK TC','PingFang TC','Microsoft JhengHei',sans-serif" font-weight="700">
+    <g font-size="25" fill="#2552ac">
+      <text x="46" y="56">前一天 20:00</text>
+      <text x="538" y="56" fill="#00675c">當天 07:00–23:00</text>
+    </g>
+    <g font-size="22" text-anchor="middle">
+      <text x="65" y="102" fill="#2552ac">1</text>
+      <text x="557" y="102" fill="#007669">2</text>
+    </g>
+    <g font-size="33" fill="#102d47">
+      <text x="46" y="165">先預測一整天的人次</text>
+      <text x="538" y="165">每小時更新一次</text>
+    </g>
+    <g font-size="24" fill="#2a455d" font-weight="400">
+      <text x="46" y="211">以各站平常週日的人次為基準，</text>
+      <text x="46" y="248">再依風雨預報和停駛風險調整。</text>
+      <text x="538" y="211">根據已知的搭車人次和停駛情況，</text>
+      <text x="538" y="248">調整接下來各時段的預測。</text>
+    </g>
+  </g>
+</svg>
