@@ -14,5 +14,6 @@
 | 資料夾 | 內容 |
 |---|---|
 | [`typhoon_final/`](typhoon_final/) | 定案的程式、說明和結果 |
+| [`deliverables/model_results_v2/predictions/`](deliverables/model_results_v2/predictions/) | 2024/7 到 2026/10 每天的逐站逐時預測，颱風停班日用 `typhoon_final/` 的前一天預測 |
 | `data/` | 程式用到的資料 |
 | `methods/`、`typhoon/` | 之前的版本，留著做紀錄，不用看 |
